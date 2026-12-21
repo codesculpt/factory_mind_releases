@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "updated": "2026-12-21",
+  "models": [
+    {
+      "id": "qwen3.5:2b",
+      "name": "Qwen 3.5 2B",
+      "tier": 1,
+      "downloadGb": 2.7,
+      "ramGb": 8,
+      "vramGb": 4,
+      "cpuOk": true,
+      "vision": true,
+      "license": "Apache 2.0",
+      "note": "Light and quick. Answers simple questions about today's figures and reads the factory picture."
+    },
+    {
+      "id": "qwen3.5:4b",
+      "name": "Qwen 3.5 4B",
+      "tier": 2,
+      "downloadGb": 3.3,
+      "ramGb": 12,
+      "vramGb": 6,
+      "cpuOk": true,
+      "vision": true,
+      "license": "Apache 2.0",
+      "note": "Good everyday assistant. Explains downtime, stock and quality figures and places machine pins."
+    },
+    {
+      "id": "gemma4:e4b",
+      "name": "Gemma 4 E4B",
+      "tier": 3,
+      "downloadGb": 6.6,
+      "ramGb": 16,
+      "vramGb": 8,
+      "cpuOk": false,
+      "vision": true,
+      "license": "Apache 2.0",
+      "note": "Clear, careful writer. Good for summaries, reports and reading pictures."
+    },
+    {
+      "id": "qwen3.5:9b",
+      "name": "Qwen 3.5 9B",
+      "tier": 4,
+      "downloadGb": 6.6,
+      "ramGb": 16,
+      "vramGb": 8,
+      "cpuOk": false,
+      "vision": true,
+      "license": "Apache 2.0",
+      "note": "Stronger reasoning over several weeks of records and longer questions."
+    },
+    {
+      "id": "gemma4:12b",
+      "name": "Gemma 4 12B",
+      "tier": 5,
+      "downloadGb": 8,
+      "ramGb": 32,
+      "vramGb": 12,
+      "cpuOk": false,
+      "vision": true,
+      "license": "Apache 2.0",
+      "note": "Detailed analysis and corrective-action advice. Slow without a graphics card."
+    },
+    {
+      "id": "qwen3.5:27b",
+      "name": "Qwen 3.5 27B",
+      "tier": 6,
+      "downloadGb": 17.5,
+      "ramGb": 32,
+      "vramGb": 24,
+      "cpuOk": false,
+      "vision": true,
+      "license": "Apache 2.0",
+      "note": "Closest to an online assistant. Only for a strong PC."
+    }
+  ]
+}
