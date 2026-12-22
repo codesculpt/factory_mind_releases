@@ -1,4 +1,55 @@
-# factory_mind_releases
+# FactoryMind
+
+FactoryMind turns a factory's everyday production and quality records into management
+information: shift reports, OEE, waste, downtime, stock, maintenance, deliveries and money, on a
+live picture of the plant. It is built for small and medium manufacturers, starting with food
+processing.
+
+Everything runs on the factory's own computers. The data stays on site, encrypted, and the app
+works without the internet.
+
+This repository holds the installers. The source code is private.
+
+## Download
+
+Open [Releases](https://github.com/codesculpt/factory_mind_releases/releases), pick the newest
+version and download `FactoryMind-Setup-<version>.exe` under Assets.
+
+## What you need
+
+- Windows 10 or 11, 64-bit
+- 8 GB of memory (16 GB to use the local AI assistant comfortably)
+- About 1 GB of free disk space for the app and its data, plus 3 to 6 GB if you install the local AI
+- One PC on site runs the Site Hub, which holds the data. Other PCs on the same network connect to it.
+
+## Install
+
+1. Run `FactoryMind-Setup-<version>.exe`.
+2. Windows may show **"Windows protected your PC"**. The installer is not code-signed yet, so
+   Windows does not know the publisher. Click **More info**, then **Run anyway**. This notice goes
+   away once the app is signed.
+3. Choose where to install and whether to set up the local AI now or later.
+4. When the app opens the first time, it asks for the site: its name, **country** (which sets the
+   currency and time zone, taken from the PC's clock and region), the administrator's sign-in and
+   a starting template for the lines and products. All of it can be changed later in Settings.
+
+## Updating
+
+Run the newer installer over the old one. Your data, users and settings are kept.
+
+## Where the data is
+
+`%APPDATA%\FactoryMind` on the Site Hub PC: the encrypted database, backups and the local AI.
+Make a backup from Settings before moving to a new PC. Uninstalling the app leaves this folder in
+place unless you choose to remove it.
+
+## Help
+
+Settings in the app explain each part. For anything else, contact CodeSculpt at
+[codesculpt.ca](https://codesculpt.ca).
+
+What changed in each version is listed in the release notes on the Releases page.
+
 ## Local AI model list
 
 `model-catalogue.json` is the list of local AI models FactoryMind can offer. When a PC is online,
