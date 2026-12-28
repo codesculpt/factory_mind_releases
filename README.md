@@ -30,8 +30,9 @@ version and download `FactoryMind-Setup-<version>.exe` under Assets.
    away once the app is signed.
 3. Choose where to install and whether to set up the local AI now or later.
 4. When the app opens the first time, it asks for the site: its name, **country** (which sets the
-   currency and time zone, taken from the PC's clock and region), the administrator's sign-in and
-   a starting template for the lines and products. All of it can be changed later in Settings.
+   currency and time zone, taken from the PC's clock and region) and the administrator's sign-in.
+   The app starts empty: add or upload your own lines, products, shifts and KPI formulas during
+   setup, or later in Settings.
 
 ## Updating
 
