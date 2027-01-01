@@ -13,36 +13,70 @@ This repository holds the installers. The source code is private.
 ## Download
 
 Open [Releases](https://github.com/codesculpt/factory_mind_releases/releases), pick the newest
-version and download `FactoryMind-Setup-<version>.exe` under Assets.
+version and download the file for your system under Assets:
+
+- **Windows:** `FactoryMind-Setup-<version>.exe`
+- **Mac** (Apple silicon and Intel): `FactoryMind-<version>-mac.dmg`
+- **Linux** (Ubuntu, Debian, Linux Mint, Zorin OS): `FactoryMind-<version>-linux.deb`
+- **Another kind of Linux, or no administrator rights:** `FactoryMind-<version>-linux.AppImage`
 
 ## What you need
 
-- Windows 10 or 11, 64-bit
+- Windows 10 or 11, macOS 13 or newer, or Linux (Ubuntu 22.04 or newer, or a system as recent), 64-bit
 - 8 GB of memory (16 GB to use the local AI assistant comfortably)
 - About 1 GB of free disk space for the app and its data, plus 3 to 6 GB if you install the local AI
 - One PC on site runs the Site Hub, which holds the data. Other PCs on the same network connect to it.
 
-## Install
+## Install on Windows
 
 1. Run `FactoryMind-Setup-<version>.exe`.
-2. Windows may show **"Windows protected your PC"**. The installer is not code-signed yet, so
-   Windows does not know the publisher. Click **More info**, then **Run anyway**. This notice goes
-   away once the app is signed.
+2. The installer is signed by CODESCULPT from version 0.12.1 on. Windows may still show **"Windows protected
+   your PC"** while the signature is new to it. Click **More info**, check that the publisher is CODESCULPT,
+   then click **Run anyway**.
 3. Choose where to install and whether to set up the local AI now or later.
 4. When the app opens the first time, it asks for the site: its name, **country** (which sets the
    currency and time zone, taken from the PC's clock and region) and the administrator's sign-in.
    The app starts empty: add or upload your own lines, products, shifts and KPI formulas during
    setup, or later in Settings.
 
+## Install on a Mac
+
+1. Open `FactoryMind-<version>-mac.dmg` and drag FactoryMind into Applications.
+2. Open it from Applications. macOS asks once to allow access to the local network. FactoryMind needs it
+   to reach other PCs, machines and sensors.
+
+The local AI is offered inside the app. There is no offline picture drawing on a Mac; the 3D and 2D plant views work without it.
+
+## Install on Linux
+
+1. Open a terminal in the Downloads folder and run
+   `sudo apt install ./FactoryMind-<version>-linux.deb`
+2. Open FactoryMind from your applications menu.
+
+For the AppImage, run `chmod +x FactoryMind-<version>-linux.AppImage` and open it. If it says that it needs
+FUSE, install the `libfuse2` package (`libfuse2t64` on Ubuntu 24.04 and newer).
+
+To check a download, put `FactoryMind-<version>-linux-SHA256SUMS.txt` beside it and run
+`sha256sum --ignore-missing -c FactoryMind-<version>-linux-SHA256SUMS.txt`. It should say OK.
+
+If other PCs connect to this one and it has a firewall, open the port: `sudo ufw allow 7443/tcp`.
+
+The local AI is offered inside the app and can be installed at any time. Drawing the plant picture offline needs Ubuntu 24.04 or
+newer.
+
 ## Updating
 
-Run the newer installer over the old one. Your data, users and settings are kept.
+FactoryMind finds new versions by itself when there is internet, downloads them in the background and asks before
+it restarts. Settings, Connection, Updates shows the version and lets you turn this off.
+
+Version 0.11.0 and older do not have this. From those, or on a PC with no internet, run the newer installer, or
+install the newer package, over the old one. Your data, users and settings are kept.
 
 ## Where the data is
 
-`%APPDATA%\FactoryMind` on the Site Hub PC: the encrypted database, backups and the local AI.
+`%APPDATA%\FactoryMind` (Mac: `~/Library/Application Support/FactoryMind`, Linux: `~/.local/share/FactoryMind`) on the Site Hub PC: the encrypted database, backups and the local AI.
 Make a backup from Settings before moving to a new PC. Uninstalling the app leaves this folder in
-place unless you choose to remove it.
+place; on Windows it asks whether to remove it.
 
 ## Help
 
